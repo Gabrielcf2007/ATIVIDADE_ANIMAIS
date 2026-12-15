@@ -22,7 +22,17 @@ td {
     background-color: white;
 }
 
+nav {
+    background-color: darkgreen;
+    padding: 15px;
+    text-align: center;
+}
 
+nav a {
+    color: white;
+    font-size: 18px;
+    margin: 10px;
+}
 
 
 
