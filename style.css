@@ -34,8 +34,19 @@ nav a {
     margin: 10px;
 }
 
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
 
+.conteúdo {
+    width: 68%;
+}
 
+.lateral {
+    width: 32%;
+}
 
 
 
